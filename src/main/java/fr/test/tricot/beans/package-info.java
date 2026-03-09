@@ -1,0 +1,1 @@
+package fr.test.tricot.beans;

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taglib xsi:schemalocation=
+"https://java.sun.com/xml/ns/javaee web-jsptaglibrary_2_1.xsd"
+xmlns="https://java.sun.com/xml/ns/javaee"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+version="2.1">
+<tlib-version>1.0</tlib-version>
+<short-name>pqdi_web_jstl_2025</short-name>
+<uri>/pqdi_web_jstl_2025</uri>
+
+<function>
+	<name>saluer</name>
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String Bonjour()</function-signature>
+</function>
+
+<function>
+	<name>DateHeure</name>
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String DateHeure()</function-signature>
+</function>
+
+<function>
+	<name>toUpperCase</name>
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String toUpperCase(java.lang.String)</function-signature>
+</function>
+
+<function>
+	<name>toLowerCase</name>
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String toLowerCase(java.lang.String)</function-signature>
+</function>
+
+<function>
+	<name>minMaj</name>
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String minMaj(java.lang.String)</function-signature>
+</function>
+<function>
+	<name>Cap</name>
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String FirstToUpperCase(java.lang.String)</function-signature>
+</function>
+
+<function>
+	<name>source</name>
+	<!-- pqdi_web_jstl_2025.functions.Functions.source(String, PageContext)-->
+	<function-class>pqdi_web_jstl_2025.functions.Functions</function-class>
+	<function-signature>java.lang.String source(java.lang.String, jakarta.servlet.jsp.PageContext)</function-signature>
+</function>
+
+<function>
+	<name>stringToSqlDate</name>
+	<!-- pqdi_web_jstl_2025.functions.Functions.source(String, PageContext)-->
+	<function-class>fr.test.tricot.tools.Mydate</function-class>
+	<function-signature>java.lang.String stringToSqldate(java.lang.String, java.lang.String)</function-signature>
+</function>
+
+<function>
+	<name>now</name>
+	<!-- pqdi_web_jstl_2025.functions.Functions.source(String, PageContext)-->
+	<function-class>fr.test.tricot.tools.Mydate</function-class>
+	<function-signature>java.lang.String now()</function-signature>
+</function>
+
+<function>
+	<name>SqlToUtil</name>
+	<!-- pqdi_web_jstl_2025.functions.Functions.source(String, PageContext)-->
+	<function-class>fr.test.tricot.tools.Mydate</function-class>
+	<function-signature>java.lang.String SqlToUtil(java.lang.Date)</function-signature>
+</function>
+
+</taglib>

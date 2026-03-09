@@ -1,0 +1,40 @@
+
+input[type=text],input[type=search],
+input[type=password],input[type=date]
+input[type=e-mail],input[type=file],
+input[type=submit]
+{
+    position: relative;
+    font-size: 1.6rem;
+    padding-top: 0.35em;
+    padding-bottom: 0.45em;
+    border: none;
+    border-radius: 0.3em;
+}
+.rech,.login,.mdp,
+.naissance,.login_forum,.pseudo
+{
+    width: 25rem;
+}
+body{
+    background-color: rgb(236, 236, 236);
+}
+h2{
+    color: blueviolet;
+    text-align: center;
+}
+h1{
+    color: blue;
+    font-weight: bold;
+    text-align: center;
+}
+input[type=submit]{
+    background-color: orangered;
+    text-align: right;
+}
+input[type=text],input[type=search],
+input[type=password],input[type=date]
+input[type=e-mail],input[type=file]{
+
+    background-color: rgb(222, 232, 157);
+}

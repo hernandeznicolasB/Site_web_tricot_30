@@ -1,0 +1,34 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-size: 18px;
+}
+
+h2{
+    color: blueviolet;
+    text-align: center;
+}
+h1{
+    color: blue;
+    font-weight: bold;
+    text-align: center;
+}
+h3{
+    font-size: 25px;
+    color: blue;
+}
+label{
+    text-align: center;
+    width: 250px;
+    color: black;
+    position: relative;
+    top: 12px;
+    left: 104px;
+}
+img{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color:orange;
+}

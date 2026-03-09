@@ -1,0 +1,18 @@
+package fr.test.tricot.beans;
+
+public class Articles {
+    private int id;
+    private String titre;
+    private String description;
+
+
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+    public String getTitre() { return titre; }
+    public void setTitre(String titre) { this.titre = titre; }
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+}
+
+
+
